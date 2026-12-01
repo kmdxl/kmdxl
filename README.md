@@ -22,6 +22,10 @@
   <a href="https://www.facebook.com/share/1CfFxodQNV/" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="Facebook" />
   </a>
+  &nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/mohammad-al-hussein-5348a1453/" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/linkedin/0A66C2" width="22" height="22" alt="LinkedIn" />
+  </a>
 </p>
 
 <p align="center">
