@@ -15,7 +15,7 @@
 ## About Me
 
 ```yaml
-name: KMDXL
+name: Mohammad Al-Hussein
 role: Computer Science Student
 
 interests:
