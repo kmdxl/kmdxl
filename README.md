@@ -11,6 +11,42 @@
 </p>
 
 <p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2200&pause=650&color=00C6FF&center=true&vCenter=true&width=680&lines=Python+%E2%80%A2+C%2B%2B+%E2%80%A2+HTML+%E2%80%A2+CSS;SQL+%E2%80%A2+Git+%E2%80%A2+GitHub+%E2%80%A2+VS+Code" alt="Technology stack animation" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=CURRENTLY%20EXPLORING&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<table>
+<tr>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://skillicons.dev/icons?i=python" width="42" alt="Python" /><br />
+  <strong>Python</strong><br />
+  <sub>Programming foundations</sub>
+</td>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codepen/codepen-original.svg" width="42" alt="Software design" /><br />
+  <strong>Software Design</strong><br />
+  <sub>Structure &amp; architecture</sub>
+</td>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git" /><br />
+  <strong>Practical Development</strong><br />
+  <sub>Learning through projects</sub>
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Exploring new concepts, one practical step at a time.</i>
+</p>
+
+<p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
 </p>
 
@@ -139,9 +175,17 @@ My current focus is developing my programming skills and turning ideas into usef
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
 </p>
 
+<table>
+<tr>
+<td bgcolor="#101D2B" align="center">
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=GITHUB%20STATISTICS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
+
+</td>
+</tr>
+</table>
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" />
@@ -161,7 +205,7 @@ My current focus is developing my programming skills and turning ideas into usef
 </p>
 
 <p align="center">
-  <i>Learn. Build. Improve. Repeat.</i>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=18&duration=2600&pause=900&color=00C6FF&center=true&vCenter=true&width=620&lines=Building+ideas+into+reality.;Learn.+Build.+Improve.+Repeat." alt="Profile signature" />
 </p>
 
 <p align="center">
