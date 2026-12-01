@@ -42,18 +42,24 @@ My current focus is developing my programming skills and turning ideas into usef
 
 ## Tech Stack
 
-**Languages & Technologies**
-
+**Programming Languages**
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+</p>
+
+**Web Technologies**
+<p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+**Database**
+<p>
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
 </p>
 
 **Tools & Platforms**
-
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
@@ -64,28 +70,30 @@ My current focus is developing my programming skills and turning ideas into usef
 
 ## Featured Projects
 
+<p align="center">
+  <i>Selected projects exploring practical software, automation, and intelligent systems.</i>
+</p>
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
 ### MARVIS
-
 **Personal AI Assistant**
 
-A local-first personal assistant designed for Windows, with an Android companion for cross-device interaction.
+A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.
 
-**Status:** Architecture & Design
+**Current Stage:** Architecture & Design
 
 </td>
 <td width="50%" valign="top">
 
 ### Industrial Digital Twin
-
 **Industrial Simulation System**
 
 A system focused on digital representations of production lines, operational simulation, and performance analysis.
 
-**Status:** In Development
+**Current Stage:** Engineering & Development
 
 </td>
 </tr>
@@ -93,12 +101,11 @@ A system focused on digital representations of production lines, operational sim
 <td colspan="2" valign="top">
 
 ### VELTOR
-
 **Vehicle Dealership Management**
 
-A SaaS-oriented system designed to help vehicle dealerships manage sales and rental operations.
+A SaaS-oriented system concept designed to help vehicle dealerships manage sales and rental operations.
 
-**Status:** Requirements & Planning
+**Current Stage:** Requirements & Planning
 
 </td>
 </tr>
