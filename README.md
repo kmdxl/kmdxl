@@ -101,27 +101,35 @@ My current focus is developing my programming skills and turning ideas into usef
 <td width="50%" valign="top">
 
 <h3>🧠 MARVIS</h3>
-<p><strong>Personal AI Assistant</strong></p>
+<p><strong>Local-First Personal AI Assistant</strong></p>
 <p>A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.</p>
 <p><img src="https://img.shields.io/badge/Stage-Architecture%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏭 Industrial Digital Twin</h3>
+<h3>🏭 Industrial Digital Twin Platform</h3>
 <p><strong>Industrial Simulation System</strong></p>
 <p>A system focused on digital representations of production lines, operational simulation, and performance analysis.</p>
-<p><img src="https://img.shields.io/badge/Stage-Engineering%20%26%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
+<p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 <h3>🚘 VELTOR</h3>
 <p><strong>Vehicle Dealership Management</strong></p>
 <p>A SaaS-oriented system concept designed to help vehicle dealerships manage sales and rental operations.</p>
 <p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Planning-12304A?style=flat-square&labelColor=0D1117" /></p>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🏢 RAMDON</h3>
+<p><strong>Real Estate Management System</strong></p>
+<p>A management system for a real estate group, covering property, client, deal, commission, and financial operations.</p>
+<p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 </tr>
