@@ -11,6 +11,12 @@
 </p>
 
 <p align="center">
+  <a href="https://www.instagram.com/kmdxl/" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="Instagram" />
+  </a>
+</p>
+
+<p align="center">
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2200&pause=650&color=00C6FF&center=true&vCenter=true&width=680&lines=Python+%E2%80%A2+C%2B%2B+%E2%80%A2+HTML+%E2%80%A2+CSS;SQL+%E2%80%A2+Git+%E2%80%A2+GitHub+%E2%80%A2+VS+Code" alt="Technology stack animation" />
 </p>
 
