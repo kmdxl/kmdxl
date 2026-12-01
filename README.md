@@ -14,6 +14,14 @@
   <a href="https://www.instagram.com/kmdxl/" target="_blank" rel="noopener noreferrer">
     <img src="https://cdn.simpleicons.org/instagram/E4405F" width="22" height="22" alt="Instagram" />
   </a>
+  &nbsp;&nbsp;
+  <a href="https://x.com/kmdxl911" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/x/FFFFFF" width="22" height="22" alt="X" />
+  </a>
+  &nbsp;&nbsp;
+  <a href="https://www.facebook.com/share/1CfFxodQNV/" target="_blank" rel="noopener noreferrer">
+    <img src="https://cdn.simpleicons.org/facebook/0866FF" width="22" height="22" alt="Facebook" />
+  </a>
 </p>
 
 <p align="center">
