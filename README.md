@@ -10,9 +10,19 @@
   <i>Turning curiosity into knowledge, and ideas into projects.</i>
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
 
-## About Me
+## <p align="center">ABOUT ME</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=ABOUT%20ME&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<table>
+<tr>
+<td width="100%" valign="top">
 
 ```yaml
 name: Mohammad Al-Hussein
@@ -38,37 +48,49 @@ I enjoy exploring new technologies, learning through practical projects, and und
 
 My current focus is developing my programming skills and turning ideas into useful applications.
 
----
+</td>
+</tr>
+</table>
 
-## Tech Stack
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
 
-**Programming Languages**
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=TECH%20STACK&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+### Programming Languages
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </p>
 
-**Web Technologies**
+### Web Technologies
 <p>
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-**Database**
+### Database
 <p>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-**Tools & Platforms**
+### Tools & Platforms
 <p>
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
 </p>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
 
-## Featured Projects
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
 
 <p align="center">
   <i>Selected projects exploring practical software, automation, and intelligent systems.</i>
@@ -78,55 +100,57 @@ My current focus is developing my programming skills and turning ideas into usef
 <tr>
 <td width="50%" valign="top">
 
-### MARVIS
-**Personal AI Assistant**
-
-A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.
-
-**Current Stage:** Architecture & Design
+<h3>🧠 MARVIS</h3>
+<p><strong>Personal AI Assistant</strong></p>
+<p>A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.</p>
+<p><img src="https://img.shields.io/badge/Stage-Architecture%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 <td width="50%" valign="top">
 
-### Industrial Digital Twin
-**Industrial Simulation System**
-
-A system focused on digital representations of production lines, operational simulation, and performance analysis.
-
-**Current Stage:** Engineering & Development
+<h3>🏭 Industrial Digital Twin</h3>
+<p><strong>Industrial Simulation System</strong></p>
+<p>A system focused on digital representations of production lines, operational simulation, and performance analysis.</p>
+<p><img src="https://img.shields.io/badge/Stage-Engineering%20%26%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 </tr>
 <tr>
 <td colspan="2" valign="top">
 
-### VELTOR
-**Vehicle Dealership Management**
-
-A SaaS-oriented system concept designed to help vehicle dealerships manage sales and rental operations.
-
-**Current Stage:** Requirements & Planning
+<h3>🚘 VELTOR</h3>
+<p><strong>Vehicle Dealership Management</strong></p>
+<p>A SaaS-oriented system concept designed to help vehicle dealerships manage sales and rental operations.</p>
+<p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Planning-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 </tr>
 </table>
 
----
-
-## GitHub Statistics
-
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
 </p>
 
-## Contribution Activity
-
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=0D1117&color=00C6FF&line=00C6FF&point=FFFFFF&area=true&hide_border=true" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=GITHUB%20STATISTICS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
 
----
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&border_radius=12&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=CONTRIBUTION%20ACTIVITY&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=0D1117&color=00C6FF&line=00C6FF&point=FFFFFF&area=true&hide_border=true&radius=12" width="100%" />
+</p>
 
 <p align="center">
   <i>Learn. Build. Improve. Repeat.</i>
