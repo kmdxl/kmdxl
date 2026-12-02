@@ -7,6 +7,7 @@ The workflow's built-in GITHUB_TOKEN is used only to commit the generated SVG.
 from __future__ import annotations
 
 import json
+import os
 import sys
 from datetime import datetime, timezone
 from html import escape
@@ -22,6 +23,9 @@ HEADERS = {
     "X-GitHub-Api-Version": "2022-11-28",
     "User-Agent": "kmdxl-public-profile-milestones",
 }
+# Workflow token is scoped to this repository; API reads remain public-only.
+if os.environ.get("GITHUB_TOKEN"):
+    HEADERS["Authorization"] = "Bearer " + os.environ["GITHUB_TOKEN"]
 
 
 def get_json(url: str):
