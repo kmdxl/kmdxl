@@ -53,9 +53,26 @@
   <sub>Structure &amp; architecture</sub>
 </td>
 <td align="center" width="33%" bgcolor="#101D2B">
-  <img src="https://skillicons.dev/icons?i=git" width="42" alt="Git" /><br />
+  <img src="https://skillicons.dev/icons?i=git" width="42" alt="Practical development" /><br />
   <strong>Practical Development</strong><br />
   <sub>Learning through projects</sub>
+</td>
+</tr>
+<tr>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://skillicons.dev/icons?i=github" width="42" alt="Git and GitHub" /><br />
+  <strong>Git &amp; GitHub</strong><br />
+  <sub>Version control &amp; collaboration</sub>
+</td>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/server.svg" width="42" alt="Backend development" /><br />
+  <strong>Backend Development</strong><br />
+  <sub>Application logic &amp; data</sub>
+</td>
+<td align="center" width="33%" bgcolor="#101D2B">
+  <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" alt="AI and local language models" /><br />
+  <strong>AI &amp; Local LLMs</strong><br />
+  <sub>Exploring local AI systems</sub>
 </td>
 </tr>
 </table>
