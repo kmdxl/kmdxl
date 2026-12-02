@@ -21,6 +21,8 @@ jobs:
         uses: actions/checkout@v7
 
       - name: Generate SVG from public GitHub data
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/generate_activity_milestones.py
 
       - name: Commit updated SVG when changed
