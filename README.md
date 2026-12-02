@@ -155,6 +155,7 @@ My current focus is developing my programming skills and turning ideas into usef
 <td width="50%" valign="top">
 
 <h3>🧠 MARVIS</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/marvis.svg" width="100%" alt="MARVIS project artwork" /></p>
 <p><strong>Local-First Personal AI Assistant</strong></p>
 <p>A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.</p>
 <p><img src="https://img.shields.io/badge/Stage-Architecture%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -163,6 +164,7 @@ My current focus is developing my programming skills and turning ideas into usef
 <td width="50%" valign="top">
 
 <h3>🏭 Industrial Digital Twin Platform</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/industrial-digital-twin.svg" width="100%" alt="Industrial Digital Twin project artwork" /></p>
 <p><strong>Industrial Simulation System</strong></p>
 <p>A system focused on digital representations of production lines, operational simulation, and performance analysis.</p>
 <p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -173,6 +175,7 @@ My current focus is developing my programming skills and turning ideas into usef
 <td width="50%" valign="top">
 
 <h3>🚘 VELTOR</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/veltor.svg" width="100%" alt="VELTOR project artwork" /></p>
 <p><strong>Vehicle Dealership Management</strong></p>
 <p>A SaaS-oriented system concept designed to help vehicle dealerships manage sales and rental operations.</p>
 <p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Planning-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -181,6 +184,7 @@ My current focus is developing my programming skills and turning ideas into usef
 <td width="50%" valign="top">
 
 <h3>🏢 RAMDON</h3>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/ramdon.svg" width="100%" alt="RAMDON project artwork" /></p>
 <p><strong>Real Estate Management System</strong></p>
 <p>A management system for a real estate group, covering property, client, deal, commission, and financial operations.</p>
 <p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -206,8 +210,40 @@ My current focus is developing my programming skills and turning ideas into usef
 </table>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&bg_color=0D1117&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&border_radius=12&bg_color=0D1117&title_color=00C6FF&text_color=FFFFFF" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&theme=github_dark&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&theme=graywhite&title_color=006B8F&icon_color=006B8F&text_color=263238" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api?username=kmdxl&show_icons=true&hide_border=true&border_radius=12&theme=github_dark&title_color=00C6FF&icon_color=00C6FF&text_color=FFFFFF" alt="GitHub statistics" />
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&border_radius=12&theme=github_dark&title_color=00C6FF&text_color=FFFFFF" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&border_radius=12&theme=graywhite&title_color=006B8F&text_color=263238" />
+    <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kmdxl&layout=compact&hide_border=true&border_radius=12&theme=github_dark&title_color=00C6FF&text_color=FFFFFF" alt="Top programming languages" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=ISOMETRIC%20CONTRIBUTION%20CALENDAR&fontSize=20&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/metrics-isocalendar.svg" width="100%" alt="Isometric GitHub contribution calendar" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=GITHUB%20ACHIEVEMENTS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/metrics-achievements.svg" width="100%" alt="GitHub achievements" />
 </p>
 
 <p align="center">
@@ -219,7 +255,27 @@ My current focus is developing my programming skills and turning ideas into usef
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=0D1117&color=00C6FF&line=00C6FF&point=FFFFFF&area=true&hide_border=true&radius=12" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=0D1117&color=00C6FF&line=00C6FF&point=FFFFFF&area=true&hide_border=true&radius=12" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=FFFFFF&color=006B8F&line=007A9E&point=263238&area=true&hide_border=true&radius=12" />
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kmdxl&bg_color=0D1117&color=00C6FF&line=00C6FF&point=FFFFFF&area=true&hide_border=true&radius=12" width="100%" alt="GitHub contribution activity graph" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=CONTRIBUTION%20SNAKE&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/kmdxl/kmdxl/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/kmdxl/kmdxl/output/github-snake.svg" />
+    <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/output/github-snake.svg" width="100%" alt="Animated GitHub contribution snake" />
+  </picture>
 </p>
 
 <p align="center">
