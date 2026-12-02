@@ -18,14 +18,14 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Check out profile repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
 
       - name: Generate SVG from public GitHub data
         run: python3 scripts/generate_activity_milestones.py
 
       - name: Commit updated SVG when changed
         run: |
-          if git diff --quiet -- assets/activity-milestones.svg; then
+          if [ -z "$(git status --porcelain -- assets/activity-milestones.svg)" ]; then
             echo "Activity milestones SVG is already up to date."
             exit 0
           fi
