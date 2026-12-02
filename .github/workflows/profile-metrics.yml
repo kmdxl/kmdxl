@@ -1,6 +1,11 @@
 name: Generate profile metrics
 
 on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/profile-metrics.yml"
   schedule:
     - cron: "45 2 * * 1"
   workflow_dispatch:
