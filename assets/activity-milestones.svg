@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1220" height="310"
+     viewBox="0 0 1220 310" role="img"
+     aria-labelledby="title description">
+  <title id="title">GitHub Activity Milestones for @kmdxl</title>
+  <desc id="description">A public profile snapshot showing repositories, stars, forks, and followers.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0D1117"/>
+      <stop offset="1" stop-color="#12304A"/>
+    </linearGradient>
+    <style>
+      .heading { font: 700 25px Arial, Helvetica, sans-serif; fill: #F4F8FC; letter-spacing: 1px; }
+      .subtitle { font: 14px Arial, Helvetica, sans-serif; fill: #9BB4C5; }
+      .label { font: 700 13px Arial, Helvetica, sans-serif; fill: #8FAFC2; letter-spacing: .6px; }
+      .value { font: 700 42px Arial, Helvetica, sans-serif; fill: #00C6FF; }
+      .unit { font: 10px Arial, Helvetica, sans-serif; fill: #7893A5; letter-spacing: 1.1px; }
+      .footer { font: 12px Arial, Helvetica, sans-serif; fill: #9BB4C5; }
+    </style>
+  </defs>
+  <rect width="1220" height="310" rx="20" fill="url(#background)"/>
+  <path d="M32 28H112" stroke="#00C6FF" stroke-width="4" stroke-linecap="round"/>
+  <text x="32" y="69" class="heading">GITHUB ACTIVITY MILESTONES</text>
+  <text x="32" y="94" class="subtitle">A live snapshot of the public profile for @kmdxl</text>
+  
+  <g transform="translate(32,128)">
+    <rect width="276" height="132" rx="16" fill="#101F30"
+          stroke="#24506A" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="132" rx="2.5" fill="#00C6FF"/>
+    <text x="22" y="38" class="label">PUBLIC REPOSITORIES</text>
+    <text x="22" y="94" class="value">2</text>
+    <text x="22" y="116" class="unit">REPOSITORIES</text>
+  </g>
+  <g transform="translate(324,128)">
+    <rect width="276" height="132" rx="16" fill="#101F30"
+          stroke="#24506A" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="132" rx="2.5" fill="#00C6FF"/>
+    <text x="22" y="38" class="label">STARS ON YOUR REPOS</text>
+    <text x="22" y="94" class="value">1</text>
+    <text x="22" y="116" class="unit">STARS</text>
+  </g>
+  <g transform="translate(616,128)">
+    <rect width="276" height="132" rx="16" fill="#101F30"
+          stroke="#24506A" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="132" rx="2.5" fill="#00C6FF"/>
+    <text x="22" y="38" class="label">FORKS OF YOUR REPOS</text>
+    <text x="22" y="94" class="value">0</text>
+    <text x="22" y="116" class="unit">FORKS</text>
+  </g>
+  <g transform="translate(908,128)">
+    <rect width="276" height="132" rx="16" fill="#101F30"
+          stroke="#24506A" stroke-width="1.5"/>
+    <rect x="0" y="0" width="5" height="132" rx="2.5" fill="#00C6FF"/>
+    <text x="22" y="38" class="label">FOLLOWERS</text>
+    <text x="22" y="94" class="value">1</text>
+    <text x="22" y="116" class="unit">FOLLOWERS</text>
+  </g>
+  <text x="32" y="286" class="footer">
+    Public profile data only · Private repositories excluded · Updated 2026-12-02 UTC
+  </text>
+  <text x="1188" y="286" text-anchor="end" class="footer">KMDXL</text>
+</svg>
