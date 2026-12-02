@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="VELTOR vehicle dealership management project artwork">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101813"/><stop offset="1" stop-color="#1A342D"/></linearGradient><linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C6A76B"/><stop offset="1" stop-color="#F0D6A0"/></linearGradient></defs>
+<rect width="640" height="230" rx="18" fill="url(#bg)"/><g fill="none" stroke="#56705F" opacity=".45"><path d="M0 181H640M0 200H640M444 0V230M464 0V230"/><circle cx="540" cy="110" r="94"/><circle cx="540" cy="110" r="70"/></g>
+<g transform="translate(466 82)" fill="none" stroke="url(#gold)" stroke-width="3"><path d="M0 44 12 18Q17 8 30 8H93Q106 8 112 19L126 44V67H0Z"/><path d="M19 20H102M15 44H111"/><circle cx="27" cy="68" r="12" fill="#101813"/><circle cx="99" cy="68" r="12" fill="#101813"/><path d="M15 44H112" stroke="#F0D6A0"/></g>
+<g transform="translate(55 63)" stroke="#C6A76B" fill="none" stroke-width="2"><path d="M0 55H105V100H0Z"/><path d="M16 55V27H89V55M28 27V12H77V27"/><path d="M11 70H94M11 83H94"/><circle cx="52" cy="12" r="5" fill="#C6A76B"/></g>
+<text x="182" y="98" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" letter-spacing="3" fill="#F7F3E8">VELTOR</text><text x="184" y="129" font-family="Arial,Helvetica,sans-serif" font-size="13" letter-spacing="2" fill="#D7BD85">DEALERSHIP MANAGEMENT</text><path d="M184 148H390" stroke="#00C6FF" stroke-width="2" opacity=".75"/><text x="184" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#C7D1C8">Sales • Rentals • Operations</text>
+</svg>
