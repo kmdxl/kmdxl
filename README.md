@@ -40,42 +40,44 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=CURRENTLY%20EXPLORING&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
 
-<table>
+<div align="center">
+<table align="center">
 <tr>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://skillicons.dev/icons?i=python" width="42" alt="Python" /><br />
   <strong>Python</strong><br />
   <sub>Programming foundations</sub>
 </td>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/codepen/codepen-original.svg" width="42" alt="Software design" /><br />
   <strong>Software Design</strong><br />
   <sub>Structure &amp; architecture</sub>
 </td>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://skillicons.dev/icons?i=git" width="42" alt="Practical development" /><br />
   <strong>Practical Development</strong><br />
   <sub>Learning through projects</sub>
 </td>
 </tr>
 <tr>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://skillicons.dev/icons?i=github" width="42" alt="Git and GitHub" /><br />
   <strong>Git &amp; GitHub</strong><br />
   <sub>Version control &amp; collaboration</sub>
 </td>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6/svgs/solid/server.svg" width="42" alt="Backend development" /><br />
   <strong>Backend Development</strong><br />
   <sub>Application logic &amp; data</sub>
 </td>
-<td align="center" width="33%" bgcolor="#101D2B">
+<td align="center" bgcolor="#101D2B">
   <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" alt="AI and local language models" /><br />
   <strong>AI &amp; Local LLMs</strong><br />
   <sub>Exploring local AI systems</sub>
 </td>
 </tr>
 </table>
+</div>
 
 <p align="center">
   <i>Exploring new concepts, one practical step at a time.</i>
