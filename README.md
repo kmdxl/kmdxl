@@ -241,11 +241,13 @@ My current focus is developing my programming skills and turning ideas into usef
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=GITHUB%20ACHIEVEMENTS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=GITHUB%20ACTIVITY%20MILESTONES&fontSize=21&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/metrics-achievements.svg" width="100%" alt="GitHub achievements" />
+  <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/activity-milestones.svg" width="100%" alt="GitHub activity milestones from public profile data" />
+  <br />
+  <sub>Automatically refreshed weekly. Public repositories only; private repositories are excluded.</sub>
 </p>
 
 <p align="center">
