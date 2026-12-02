@@ -232,6 +232,8 @@ My current focus is developing my programming skills and turning ideas into usef
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/metrics-isocalendar.svg" width="100%" alt="Isometric GitHub contribution calendar" />
+  <br />
+  <sub>Automatically refreshed through GitHub Actions.</sub>
 </p>
 
 <p align="center">
