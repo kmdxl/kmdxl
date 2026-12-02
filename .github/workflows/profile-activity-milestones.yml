@@ -1,0 +1,37 @@
+name: Generate GitHub activity milestones
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "scripts/generate_activity_milestones.py"
+      - ".github/workflows/profile-activity-milestones.yml"
+  schedule:
+    - cron: "15 3 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Generate SVG from public GitHub data
+        run: python3 scripts/generate_activity_milestones.py
+
+      - name: Commit updated SVG when changed
+        run: |
+          if git diff --quiet -- assets/activity-milestones.svg; then
+            echo "Activity milestones SVG is already up to date."
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/activity-milestones.svg
+          git commit -m "chore: refresh public GitHub activity milestones [skip ci]"
+          git push
