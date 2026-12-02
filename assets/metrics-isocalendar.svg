@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="240" viewBox="0 0 900 240" role="img" aria-label="Isometric contribution calendar is being generated">
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0D1117"/><stop offset="1" stop-color="#12304A"/></linearGradient></defs>
+<rect width="900" height="240" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#00C6FF" stroke-width="2" opacity=".7">
+<path d="M120 156 260 76 400 156 260 236Z" opacity=".18"/>
+<path d="M260 76V236M190 116V196M330 116V196M120 156 260 236M400 156 260 76"/>
+</g>
+<g fill="#00C6FF" opacity=".75">
+<path d="M160 150l24-14 24 14-24 14z"/><path d="M208 122l24-14 24 14-24 14z"/><path d="M256 94l24-14 24 14-24 14z"/>
+<path d="M256 178l24-14 24 14-24 14z"/><path d="M304 150l24-14 24 14-24 14z"/><path d="M352 178l24-14 24 14-24 14z"/>
+</g>
+<text x="470" y="104" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#F4F8FC">ISOMETRIC CONTRIBUTION CALENDAR</text>
+<text x="470" y="145" font-family="Arial,Helvetica,sans-serif" font-size="17" fill="#9EB3C2">The live calendar will appear after the first metrics run.</text>
+<path d="M470 174H820" stroke="#C7A96B" stroke-width="2" opacity=".8"/>
+</svg>
