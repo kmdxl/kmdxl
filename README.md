@@ -114,25 +114,25 @@ My current focus is developing my programming skills and turning ideas into usef
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=TECH%20STACK&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
 
-### Programming Languages
-<p>
+<h3 align="center">Programming Languages</h3>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
 </p>
 
-### Web Technologies
-<p>
+<h3 align="center">Web Technologies</h3>
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
 </p>
 
-### Database
-<p>
+<h3 align="center">Database</h3>
+<p align="center">
   <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=databricks&logoColor=white" />
 </p>
 
-### Tools & Platforms
-<p>
+<h3 align="center">Tools &amp; Platforms</h3>
+<p align="center">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
   <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
