@@ -1,29 +1,30 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="BidiCraft Arabic and English DOCX repair project artwork">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="BIDICRAFT Arabic DOCX repair project artwork">
 <defs>
   <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1420"/><stop offset="1" stop-color="#12304A"/></linearGradient>
   <linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#8CEBFF"/></linearGradient>
 </defs>
 <rect width="640" height="230" rx="18" fill="url(#bg)"/>
 <g fill="none" stroke="#2C5872" opacity=".55">
-  <path d="M0 176H640M0 195H640M430 0V230M450 0V230"/>
-  <circle cx="535" cy="110" r="86"/><circle cx="535" cy="110" r="66"/><circle cx="535" cy="110" r="44"/>
+  <path d="M0 181H640M0 200H640M440 0V230M460 0V230"/>
+  <circle cx="540" cy="110" r="94"/><circle cx="540" cy="110" r="70"/><circle cx="540" cy="110" r="45"/>
 </g>
-<g transform="translate(485 55)" fill="none" stroke="url(#a)" stroke-width="3" stroke-linejoin="round">
-  <path d="M10 0H70L96 26V112H10Z"/>
-  <path d="M70 0V27H96"/>
-  <path d="M27 48H77M27 63H77M27 78H66" stroke-linecap="round"/>
-  <path d="M29 94H48M56 94H76" stroke="#8CEBFF" stroke-width="4" stroke-linecap="round"/>
+<g transform="translate(480 55)" fill="none" stroke="url(#a)" stroke-width="3" stroke-linejoin="round">
+  <path d="M12 0H70L98 27V112H12Z"/>
+  <path d="M70 0V27H98"/>
+  <path d="M28 48H81M28 64H81M28 80H66" stroke-linecap="round"/>
+  <path d="M29 96H49M59 96H80" stroke="#8CEBFF" stroke-width="4" stroke-linecap="round"/>
+  <path d="M3 57H-8M-8 57 0 49M-8 57 0 65" stroke="#8CEBFF" stroke-linecap="round"/>
 </g>
-<g transform="translate(52 58)" fill="none" stroke="#00C6FF" stroke-width="2.5">
+<g transform="translate(55 58)" fill="none" stroke="#00C6FF" stroke-width="2.5">
   <rect x="0" y="0" width="104" height="112" rx="9"/>
-  <path d="M17 25H86M17 41H72M17 57H60" stroke="#9DEBFF" stroke-linecap="round"/>
+  <path d="M17 25H86M17 41H74M17 57H62" stroke="#9DEBFF" stroke-linecap="round"/>
   <path d="M18 78H43M61 78H86" stroke="#C7F5FF" stroke-linecap="round"/>
   <path d="M49 69 57 78 49 87" stroke="#C7F5FF" stroke-linecap="round" stroke-linejoin="round"/>
   <path d="M18 96H86" stroke="#9DEBFF" stroke-linecap="round"/>
 </g>
-<text x="185" y="96" font-family="Arial,Helvetica,sans-serif" font-size="36" font-weight="700" letter-spacing="2.5" fill="#F4F8FC">BidiCraft</text>
-<text x="187" y="128" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2" fill="#00C6FF">ARABIC–ENGLISH DOCX REPAIR</text>
-<path d="M187 148H418" stroke="#C7A96B" stroke-width="2" opacity=".85"/>
-<text x="187" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#B9C8D5">RTL formatting • Safe repair • Local preview</text>
+<text x="182" y="97" font-family="Arial,Helvetica,sans-serif" font-size="33" font-weight="700" letter-spacing="2.8" fill="#F4F8FC">BIDICRAFT</text>
+<text x="184" y="129" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2" fill="#00C6FF">ARABIC DOCX REPAIR</text>
+<path d="M184 148H390" stroke="#C7A96B" stroke-width="2" opacity=".85"/>
+<text x="184" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#B9C8D5">RTL Formatting • Safe Repair • Preview</text>
 </svg>
