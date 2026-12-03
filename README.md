@@ -222,6 +222,13 @@ My current focus is developing my programming skills and turning ideas into usef
 </td>
 <td width="50%" valign="top">
 
+<h3><a href="https://github.com/kmdxl/lily-scene">🌸 Lily Scene</a></h3>
+<p align="center"><a href="https://github.com/kmdxl/lily-scene"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/lily-scene.svg" width="100%" alt="Lily Scene interactive 3D flower showcase artwork" /></a></p>
+<p><strong>Interactive 3D Visual Showcase</strong></p>
+<p>A WebGL-based lily-flower scene featuring procedural visuals, subtle animation, and mouse-controlled viewing.</p>
+<p><img src="https://img.shields.io/badge/Stage-Interactive%20Showcase-12304A?style=flat-square&labelColor=0D1117" /></p>
+<p><sub>Original implementation by <a href="https://github.com/divyashrma18">divyashrma18</a>; included with permission.</sub></p>
+
 </td>
 </tr>
 </table>
