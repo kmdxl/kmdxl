@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Software+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Improving" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=21&duration=3000&pause=1000&color=00C6FF&center=true&vCenter=true&width=600&lines=Computer+Science+Student;Aspiring+Full-Stack+Developer;Exploring+Artificial+Intelligence;Learning+%7C+Building+%7C+Improving" />
 </p>
 
 <p align="center">
@@ -99,7 +99,9 @@
 
 ```yaml
 name: Mohammad Al-Hussein
-role: Computer Science Student
+role: Aspiring Full-Stack Developer
+education: Computer Science Student
+goal: Become a Full-Stack Developer
 
 interests:
   - Software Development
@@ -109,17 +111,19 @@ interests:
 
 currently_learning:
   - Python
+  - Frontend Development
+  - Backend Development
+  - Database Fundamentals
   - Software Design
-  - Practical Application Development
 
 mindset: Learn, Build, Improve.
 ```
 
-I'm a Computer Science student interested in technology and software development.
+I'm a Computer Science student working toward becoming a Full-Stack Developer.
 
-I enjoy exploring new technologies, learning through practical projects, and understanding how software systems work.
+I'm building my skills across frontend and backend development, databases, and software design through practical projects. I enjoy exploring new technologies and understanding how complete software systems work.
 
-My current focus is developing my programming skills and turning ideas into useful applications.
+My goal is to grow into a well-rounded developer who can build useful applications from the user interface to the backend.
 
 </td>
 </tr>
