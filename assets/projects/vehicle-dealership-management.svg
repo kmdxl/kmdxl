@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Vehicle dealership management system artwork">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#101813"/><stop offset="1" stop-color="#1A342D"/></linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#C6A76B"/><stop offset="1" stop-color="#F0D6A0"/></linearGradient>
+  </defs>
+  <rect width="640" height="230" rx="18" fill="url(#bg)"/>
+  <g fill="none" stroke="#56705F" opacity=".45"><path d="M0 181H640M0 200H640M444 0V230M464 0V230"/><circle cx="540" cy="110" r="94"/><circle cx="540" cy="110" r="70"/></g>
+  <g transform="translate(420 75)" fill="none" stroke="url(#accent)" stroke-width="3" stroke-linejoin="round">
+    <path d="M0 48 18 17Q23 8 36 8H132Q145 8 151 20L168 48V75H0Z"/>
+    <path d="M28 20H137M15 48H154"/>
+    <circle cx="34" cy="76" r="13" fill="#101813"/><circle cx="133" cy="76" r="13" fill="#101813"/>
+  </g>
+  <g transform="translate(54 62)" fill="none" stroke="url(#accent)" stroke-width="3">
+    <path d="M0 48H104V106H0Z"/><path d="M14 48V23H90V48M26 23V8H78V23"/><path d="M13 66H91M13 84H91"/>
+    <circle cx="52" cy="8" r="4" fill="#C6A76B"/>
+  </g>
+  <text x="185" y="96" font-family="Arial,Helvetica,sans-serif" font-size="30" font-weight="700" letter-spacing="1.4" fill="#F7F3E8">DEALERSHIP</text>
+  <text x="187" y="129" font-family="Arial,Helvetica,sans-serif" font-size="18" font-weight="600" letter-spacing="2" fill="#D7BD85">MANAGEMENT SYSTEM</text>
+  <path d="M187 148H385" stroke="#00C6FF" stroke-width="2" opacity=".75"/>
+  <text x="187" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#C7D1C8">Inventory • Sales • Rentals • Operations</text>
+</svg>

@@ -1,0 +1,33 @@
+name: Generate profile metrics
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "README.md"
+      - ".github/workflows/profile-metrics.yml"
+  schedule:
+    - cron: "45 2 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  metrics:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate isometric contribution calendar
+        uses: lowlighter/metrics@v3.34
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          user: kmdxl
+          filename: assets/metrics-isocalendar.svg
+          base: ""
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+          config_timezone: Europe/Istanbul
+          output_action: commit
+          committer_branch: main
+          committer_message: "chore: refresh isometric contribution calendar [Skip GitHub Action]"
+          plugins_errors_fatal: yes
