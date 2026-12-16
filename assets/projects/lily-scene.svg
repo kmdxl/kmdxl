@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Lily Scene interactive 3D flower showcase artwork">
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#090F19"/>
+    <stop offset="1" stop-color="#20203A"/>
+  </linearGradient>
+  <linearGradient id="petal" x1="0" y1="0" x2="1" y2="1">
+    <stop stop-color="#FFE4F0"/>
+    <stop offset=".48" stop-color="#F28AB6"/>
+    <stop offset="1" stop-color="#A94783"/>
+  </linearGradient>
+  <linearGradient id="petal2" x1="0" y1="0" x2="0" y2="1">
+    <stop stop-color="#FFD6E8"/>
+    <stop offset="1" stop-color="#D85A9C"/>
+  </linearGradient>
+  <linearGradient id="stem" x1="0" y1="0" x2="1" y2="0">
+    <stop stop-color="#8FBF88"/>
+    <stop offset="1" stop-color="#315E59"/>
+  </linearGradient>
+  <radialGradient id="glow">
+    <stop stop-color="#F08BB9" stop-opacity=".32"/>
+    <stop offset="1" stop-color="#F08BB9" stop-opacity="0"/>
+  </radialGradient>
+  <filter id="soft" x="-60%" y="-60%" width="220%" height="220%">
+    <feGaussianBlur stdDeviation="5"/>
+  </filter>
+</defs>
+<rect width="640" height="230" rx="18" fill="url(#bg)"/>
+<g fill="none" stroke="#476078" opacity=".24">
+  <path d="M0 42H640M0 190H640M32 0V230M608 0V230"/>
+  <circle cx="510" cy="113" r="98"/>
+  <circle cx="510" cy="113" r="77"/>
+  <circle cx="510" cy="113" r="55"/>
+</g>
+<ellipse cx="505" cy="110" rx="112" ry="106" fill="url(#glow)"/>
+<g transform="translate(505 106)">
+  <path d="M0 30C-2 70 8 100 1 127" fill="none" stroke="url(#stem)" stroke-width="5" stroke-linecap="round"/>
+  <path d="M2 88C-35 54-70 62-75 84C-48 101-17 102 2 88Z" fill="#3C765C" stroke="#75A97B" stroke-width="1.5"/>
+  <path d="M3 108C28 74 62 78 70 98C45 119 20 121 3 108Z" fill="#315E59" stroke="#75A97B" stroke-width="1.5"/>
+  <g stroke="#FFD3E5" stroke-opacity=".48" stroke-width="1.4">
+    <path d="M0 2C-8-48-55-83-67-52C-72-26-39 4 0 14Z" fill="url(#petal)"/>
+    <path d="M0 2C10-53 50-84 66-56C76-29 42 4 0 14Z" fill="url(#petal2)"/>
+    <path d="M0 5C-37-31-90-23-79 7C-66 31-28 31 4 17Z" fill="url(#petal2)"/>
+    <path d="M0 5C39-31 88-23 78 7C64 31 27 31-4 17Z" fill="url(#petal)"/>
+    <path d="M-3 10C-25 39-18 75 0 70C20 74 27 39 3 10Z" fill="#D95A9C"/>
+  </g>
+  <g fill="none" stroke="#FFF0A8" stroke-width="2.2" stroke-linecap="round">
+    <path d="M-4 15Q-16-5-24-24M0 15Q-2-8 4-31M5 15Q18-4 28-23"/>
+  </g>
+  <g fill="#F4D77A">
+    <ellipse cx="-24" cy="-25" rx="4.8" ry="7" transform="rotate(-30 -24 -25)"/>
+    <ellipse cx="4" cy="-33" rx="4.8" ry="7"/>
+    <ellipse cx="29" cy="-24" rx="4.8" ry="7" transform="rotate(30 29 -24)"/>
+  </g>
+  <circle r="5" cy="13" fill="#F8D889"/>
+</g>
+<g fill="#F5A8CB" opacity=".8">
+  <circle cx="410" cy="56" r="2"/><circle cx="590" cy="49" r="1.6"/><circle cx="585" cy="166" r="2"/>
+  <circle cx="430" cy="169" r="1.5"/><circle cx="550" cy="26" r="1.3"/>
+</g>
+<g font-family="Arial,Helvetica,sans-serif">
+  <text x="48" y="100" font-size="34" font-weight="700" letter-spacing="2.2" fill="#F7F3F8">LILY SCENE</text>
+  <text x="50" y="132" font-size="14" letter-spacing="2.3" fill="#EBA6C6">INTERACTIVE 3D SHOWCASE</text>
+  <path d="M50 153H280" stroke="#D66C9D" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  <text x="50" y="179" font-size="12" letter-spacing="1.6" fill="#AAB8C8">HTML  •  JAVASCRIPT  •  WEBGL</text>
+</g>
+</svg>
