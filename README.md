@@ -205,27 +205,9 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <p><sub>TypeScript · Three.js · WebGPU · WebGL 2 · Vite</sub></p>
 
 </td>
-<td width="50%" valign="top">
-
-<h3>🏢 RAMDON</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/ramdon-banner.jpg" width="100%" alt="RAMDON project artwork" /></p>
-<p><strong>Real Estate Management System</strong></p>
-<p>A management system for a real estate group, covering property, client, deal, commission, and financial operations.</p>
-<p><img src="https://img.shields.io/badge/Stage-Requirements%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
-
-</td>
 </tr>
 <tr>
-<td width="50%" valign="top">
 
-<h3><a href="https://github.com/kmdxl/inside-the-machine">⚙️ Inside the Machine</a></h3>
-<p align="center"><a href="https://github.com/kmdxl/inside-the-machine"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/inside-the-machine-banner.jpg" width="100%" alt="Inside the Machine PC hardware encyclopedia artwork" /></a></p>
-<p><strong>PC Hardware Encyclopedia</strong></p>
-<p>A Laravel 12-powered guide to essential PC components, with an image-led catalog and dedicated detail pages backed by MySQL and Eloquent.</p>
-<p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
-<p><sub>PHP · Laravel 12 · MySQL · Blade</sub></p>
-
-</td>
 </tr>
 </table>
 
