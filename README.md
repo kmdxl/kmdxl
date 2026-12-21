@@ -205,8 +205,6 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <p><sub>TypeScript · Three.js · WebGPU · WebGL 2 · Vite</sub></p>
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/kmdxl/inside-the-machine">⚙️ Inside the Machine</a></h3>
