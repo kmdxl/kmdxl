@@ -195,7 +195,11 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 </td>
 </tr>
 <tr>
+<td width="50%" valign="top">
 
+
+
+</td>
 <td width="50%" valign="top">
 
 <h3>🏢 RAMDON</h3>
