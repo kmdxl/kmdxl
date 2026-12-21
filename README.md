@@ -218,15 +218,6 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <tr>
 <td width="50%" valign="top">
 
-<h3><a href="https://github.com/kmdxl/bidicraft">📝 BidiCraft</a></h3>
-<p align="center"><a href="https://github.com/kmdxl/bidicraft"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/bidicraft-banner.jpg" width="100%" alt="BidiCraft project artwork" /></a></p>
-<p><strong>Arabic-English DOCX Repair Tool</strong></p>
-<p>A local-first Windows tool for diagnosing and repairing RTL and bidirectional formatting issues in existing Word documents.</p>
-<p><img src="https://img.shields.io/badge/Stage-Technical%20Planning-12304A?style=flat-square&labelColor=0D1117" /></p>
-
-</td>
-<td width="50%" valign="top">
-
 <h3><a href="https://github.com/kmdxl/inside-the-machine">⚙️ Inside the Machine</a></h3>
 <p align="center"><a href="https://github.com/kmdxl/inside-the-machine"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/inside-the-machine-banner.jpg" width="100%" alt="Inside the Machine PC hardware encyclopedia artwork" /></a></p>
 <p><strong>PC Hardware Encyclopedia</strong></p>
