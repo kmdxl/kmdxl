@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Organic Generative Art flowing particle field artwork">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#080F18"/><stop offset=".56" stop-color="#10243A"/><stop offset="1" stop-color="#07121D"/>
+    </linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#087CA8"/><stop offset=".48" stop-color="#00C6FF"/><stop offset="1" stop-color="#B7F5FF"/>
+    </linearGradient>
+    <linearGradient id="flow2" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#174A70"/><stop offset=".55" stop-color="#31BCE8"/><stop offset="1" stop-color="#D0FAFF"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#00BCEB" stop-opacity=".28"/><stop offset="1" stop-color="#00BCEB" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="smallGlow" x="-80%" y="-80%" width="260%" height="260%">
+      <feGaussianBlur stdDeviation="1.7"/>
+    </filter>
+  </defs>
+  <rect width="640" height="230" rx="16" fill="url(#bg)"/>
+  <ellipse cx="245" cy="116" rx="230" ry="132" fill="url(#glow)"/>
+  <g stroke="#28506A" stroke-width=".7" opacity=".28">
+    <path d="M0 42H640M0 82H640M0 122H640M0 162H640M0 202H640"/>
+    <path d="M42 0V230M82 0V230M122 0V230M162 0V230M202 0V230M242 0V230M282 0V230M322 0V230M362 0V230"/>
+  </g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-24 159C48 23 113 23 169 103S270 215 334 123 458 16 548 93" stroke="#008DBF" stroke-width="15" opacity=".19" filter="url(#soft)"/>
+    <path d="M-20 155C46 37 113 31 166 104S268 210 333 122 461 20 550 91" stroke="url(#flow)" stroke-width="2.2" opacity=".8"/>
+    <path d="M-28 180C47 82 97 65 152 121S257 222 325 150 447 48 559 119" stroke="url(#flow2)" stroke-width="1.3" opacity=".72"/>
+    <path d="M-18 128C48 5 124 6 188 91S290 181 348 111 461 5 575 74" stroke="#4CCFFF" stroke-width="1" opacity=".55"/>
+    <path d="M15 208C81 113 122 92 174 137S276 211 342 163 446 79 538 135" stroke="#1689BA" stroke-width="1.1" opacity=".7"/>
+    <path d="M40 20C113 82 139 155 216 167S341 112 388 70 486 26 576 42" stroke="#77E5FF" stroke-width=".9" opacity=".42"/>
+    <path d="M8 88C85 20 138 52 193 115S287 194 362 133 477 48 622 82" stroke="#1689BA" stroke-width="1" opacity=".58"/>
+  </g>
+  <g fill="#8DEBFF">
+    <circle cx="32" cy="117" r="1.7"/><circle cx="53" cy="83" r="1.2"/><circle cx="76" cy="58" r="1.4"/>
+    <circle cx="99" cy="51" r="1.2"/><circle cx="123" cy="68" r="1.5"/><circle cx="145" cy="91" r="1.2"/>
+    <circle cx="168" cy="116" r="1.8"/><circle cx="190" cy="143" r="1.1"/><circle cx="215" cy="160" r="1.6"/>
+    <circle cx="242" cy="170" r="1.2"/><circle cx="269" cy="165" r="1.8"/><circle cx="293" cy="148" r="1.3"/>
+    <circle cx="319" cy="126" r="1.7"/><circle cx="344" cy="103" r="1.2"/><circle cx="369" cy="79" r="1.7"/>
+    <circle cx="396" cy="59" r="1.1"/><circle cx="425" cy="52" r="1.5"/><circle cx="452" cy="64" r="1.2"/>
+    <circle cx="478" cy="82" r="1.7"/><circle cx="504" cy="101" r="1.1"/>
+  </g>
+  <g fill="#36C6F2" opacity=".9">
+    <circle cx="19" cy="174" r="1.2"/><circle cx="62" cy="139" r="1.1"/><circle cx="88" cy="103" r="1.6"/>
+    <circle cx="112" cy="91" r=".9"/><circle cx="139" cy="112" r="1.4"/><circle cx="194" cy="178" r="1"/>
+    <circle cx="231" cy="192" r="1.2"/><circle cx="280" cy="188" r="1"/><circle cx="311" cy="162" r="1.4"/>
+    <circle cx="356" cy="137" r="1"/><circle cx="388" cy="103" r="1.4"/><circle cx="429" cy="81" r="1"/>
+    <circle cx="467" cy="97" r="1.2"/><circle cx="515" cy="130" r="1.4"/>
+  </g>
+  <g transform="translate(468 0)">
+    <path d="M0 26V204" stroke="#2D607B" opacity=".6"/>
+    <text x="24" y="83" fill="#F2F8FC" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.2">ORGANIC</text>
+    <text x="24" y="108" fill="#F2F8FC" font-family="Arial,Helvetica,sans-serif" font-size="19" font-weight="700" letter-spacing="1.2">GENERATIVE ART</text>
+    <path d="M24 124H147" stroke="#00C6FF" stroke-width="2"/>
+    <text x="24" y="147" fill="#8DEBFF" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="2">FLOW STUDY 01</text>
+    <text x="24" y="166" fill="#A9BAC9" font-family="Arial,Helvetica,sans-serif" font-size="9" letter-spacing="1">WEBGPU · PARTICLE SYSTEMS</text>
+  </g>
+  <g fill="#C2F7FF" opacity=".7" filter="url(#smallGlow)">
+    <circle cx="80" cy="58" r="2.5"/><circle cx="168" cy="116" r="2.2"/><circle cx="269" cy="165" r="2.4"/>
+    <circle cx="369" cy="79" r="2.1"/><circle cx="452" cy="64" r="2.2"/>
+  </g>
+</svg>
