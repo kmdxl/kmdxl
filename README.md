@@ -178,7 +178,7 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <td width="50%" valign="top">
 
 <h3>🧠 MARVIS</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/marvis-banner.jpg" width="100%" alt="MARVIS project artwork" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/marvis.svg" width="100%" alt="MARVIS project artwork" /></p>
 <p><strong>Local-First Personal AI Assistant</strong></p>
 <p>A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.</p>
 <p><img src="https://img.shields.io/badge/Stage-Architecture%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -187,7 +187,7 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <td width="50%" valign="top">
 
 <h3>🏭 Industrial Digital Twin Platform</h3>
-<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/industrial-digital-twin-banner.jpg" width="100%" alt="Industrial Digital Twin project artwork" /></p>
+<p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/industrial-digital-twin.svg" width="100%" alt="Industrial Digital Twin project artwork" /></p>
 <p><strong>Industrial Simulation System</strong></p>
 <p>A system focused on digital representations of production lines, operational simulation, and performance analysis.</p>
 <p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
@@ -208,7 +208,7 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <td width="50%" valign="top">
 
 <h3><a href="https://github.com/kmdxl/inside-the-machine">⚙️ Inside the Machine</a></h3>
-<p align="center"><a href="https://github.com/kmdxl/inside-the-machine"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/inside-the-machine-banner.jpg" width="100%" alt="Inside the Machine PC hardware encyclopedia artwork" /></a></p>
+<p align="center"><a href="https://github.com/kmdxl/inside-the-machine"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/inside-the-machine.svg" width="100%" alt="Inside the Machine PC hardware encyclopedia artwork" /></a></p>
 <p><strong>PC Hardware Encyclopedia</strong></p>
 <p>A Laravel 12-powered guide to essential PC components, with an image-led catalog and dedicated detail pages backed by MySQL and Eloquent.</p>
 <p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>

@@ -1,8 +1,47 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Industrial Digital Twin Platform project artwork">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1420"/><stop offset="1" stop-color="#163A43"/></linearGradient><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#8FE4C5"/></linearGradient></defs>
-<rect width="640" height="230" rx="18" fill="url(#bg)"/><g stroke="#456D6D" opacity=".4"><path d="M0 183H640M0 202H640M445 0V230M465 0V230"/><path d="M0 0 210 230M35 0 245 230"/></g>
-<g transform="translate(470 48)" fill="none" stroke="url(#g)" stroke-width="3"><path d="M0 102V38L33 20 66 38V102ZM66 102V15L99 0 132 15V102"/><path d="M14 56H52M14 72H52M80 35H118M80 52H118"/><path d="M-8 110H142"/><circle cx="33" cy="20" r="5" fill="#00C6FF"/><circle cx="99" cy="0" r="5" fill="#00C6FF"/></g>
-<g transform="translate(52 63)" fill="none" stroke="#8FE4C5" stroke-width="2.5"><rect x="0" y="35" width="28" height="48" rx="3"/><rect x="37" y="15" width="28" height="68" rx="3"/><rect x="74" y="0" width="28" height="83" rx="3"/><path d="M-4 91H110M14 49H22M51 29H59M88 14H96"/><path d="M14 35 51 15 88 0" stroke="#00C6FF" stroke-dasharray="4 5"/></g>
-<text x="182" y="96" font-family="Arial,Helvetica,sans-serif" font-size="25" font-weight="700" fill="#F4F8FC">INDUSTRIAL DIGITAL TWIN</text><text x="184" y="127" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2" fill="#8FE4C5">SIMULATION • ANALYSIS</text><path d="M184 148H410" stroke="#C7A96B" stroke-width="2" opacity=".8"/><text x="184" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#B9C8D5">Production lines and operational insight</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Industrial digital twin showing a glowing factory and production-line simulation">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F18"/><stop offset=".56" stop-color="#10243A"/><stop offset="1" stop-color="#07121D"/></linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#1D526A"/><stop offset="1" stop-color="#0B1D2A"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087CA8"/><stop offset=".48" stop-color="#00C6FF"/><stop offset="1" stop-color="#B7F5FF"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00BCEB" stop-opacity=".3"/><stop offset="1" stop-color="#00BCEB" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="halo" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2"/></filter>
+  </defs>
+  <rect width="640" height="230" rx="16" fill="url(#bg)"/>
+  <ellipse cx="252" cy="119" rx="235" ry="132" fill="url(#glow)"/>
+  <g stroke="#28506A" stroke-width=".7" opacity=".25"><path d="M0 42H640M0 82H640M0 122H640M0 162H640M0 202H640"/><path d="M42 0V230M82 0V230M122 0V230M162 0V230M202 0V230M242 0V230M282 0V230M322 0V230M362 0V230M402 0V230"/></g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-25 162C50 40 119 33 175 101S271 207 337 128 414 38 466 79" stroke="#008DBF" stroke-width="15" opacity=".17" filter="url(#soft)"/>
+    <path d="M-25 162C50 40 119 33 175 101S271 207 337 128 414 38 466 79" stroke="url(#flow)" stroke-width="2.1" opacity=".82"/>
+    <path d="M-24 185C50 89 112 67 166 122S267 215 336 153 413 71 466 111" stroke="#31BCE8" stroke-width="1.2" opacity=".72"/>
+    <path d="M-10 128C59 11 129 10 190 87S286 180 347 115 421 21 466 59" stroke="#4CCFFF" stroke-width="1" opacity=".55"/>
+    <path d="M18 207C83 120 131 93 185 140S286 205 349 166 417 106 466 140" stroke="#1689BA" stroke-width="1.1" opacity=".7"/>
+  </g>
+  <g transform="translate(75 0)" fill="none" stroke="#52CFF1" stroke-width="1.7">
+    <path d="M4 157V104L39 84 74 104V157Z" fill="url(#steel)" stroke="#2B94B8"/>
+    <path d="M74 157V87L107 68 141 87V157Z" fill="#102E42" stroke="#3AAED1"/>
+    <path d="M141 157V111L170 94 199 111V157Z" fill="url(#steel)" stroke="#2B94B8"/>
+    <path d="M20 119H58M20 132H58M90 105H125M90 120H125M154 126H185" stroke="#9DEBFF" stroke-width="1.2" opacity=".8"/>
+    <path d="M24 84V57H34V87M45 84V46H55V95M102 68V40H112V74M124 68V30H134V75" stroke="#4BC9ED" stroke-width="2"/>
+    <path d="M24 57H34M45 46H55M102 40H112M124 30H134" stroke="#A9F2FF" stroke-width="2"/>
+    <path d="M-3 162H209" stroke="#70E3FF" stroke-width="2"/>
+    <path d="M15 162V175M49 162V175M83 162V175M117 162V175M151 162V175M185 162V175" stroke="#45B9DF" opacity=".8"/>
+    <circle cx="39" cy="84" r="3" fill="#C8F8FF" stroke="none"/><circle cx="107" cy="68" r="3" fill="#C8F8FF" stroke="none"/>
+  </g>
+  <g transform="translate(84 -22)" fill="none" stroke="#8DEBFF" stroke-width="1" opacity=".34" stroke-dasharray="4 5">
+    <path d="M4 157V104L39 84 74 104V157M74 157V87L107 68 141 87V157M141 157V111L170 94 199 111V157"/>
+    <path d="M20 119H58M90 105H125M154 126H185M24 57H34M45 46H55M102 40H112M124 30H134"/>
+  </g>
+  <g fill="#8DEBFF"><circle cx="24" cy="119" r="1.4"/><circle cx="58" cy="132" r="1.2"/><circle cx="181" cy="91" r="1.6"/><circle cx="220" cy="162" r="1.2"/><circle cx="270" cy="182" r="1.4"/><circle cx="321" cy="138" r="1.5"/><circle cx="382" cy="80" r="1.2"/><circle cx="432" cy="94" r="1.3"/></g>
+  <g fill="none" stroke="#00C6FF" stroke-width="1.3" opacity=".78"><path d="M54 190H416" stroke-dasharray="2 7"/><path d="M216 177V194M288 163V194M359 135V194"/></g>
+  <g fill="#C2F7FF" filter="url(#halo)"><circle cx="216" cy="177" r="2.3"/><circle cx="288" cy="163" r="2.3"/><circle cx="359" cy="135" r="2.3"/></g>
+  <path d="M468 26V204" stroke="#2D607B" opacity=".6"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="490" y="79" fill="#F2F8FC" font-size="16.5" font-weight="700" letter-spacing=".6">INDUSTRIAL</text>
+    <text x="490" y="101" fill="#F2F8FC" font-size="16.5" font-weight="700" letter-spacing=".6">DIGITAL TWIN</text>
+    <path d="M490 117H610" stroke="#00C6FF" stroke-width="2"/>
+    <text x="490" y="140" fill="#8DEBFF" font-size="8.8" letter-spacing="1">FACTORY SIMULATION</text>
+    <text x="490" y="158" fill="#A9BAC9" font-size="8.4" letter-spacing=".6">SCENARIO ANALYSIS</text>
+  </g>
 </svg>

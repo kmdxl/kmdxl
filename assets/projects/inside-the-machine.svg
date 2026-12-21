@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="Inside the Machine PC hardware components around a luminous processor">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F18"/><stop offset=".56" stop-color="#10243A"/><stop offset="1" stop-color="#07121D"/></linearGradient>
+    <linearGradient id="board" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#19445A"/><stop offset="1" stop-color="#091A27"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087CA8"/><stop offset=".48" stop-color="#00C6FF"/><stop offset="1" stop-color="#B7F5FF"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00BCEB" stop-opacity=".32"/><stop offset="1" stop-color="#00BCEB" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="halo" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="640" height="230" rx="16" fill="url(#bg)"/>
+  <ellipse cx="248" cy="116" rx="232" ry="135" fill="url(#glow)"/>
+  <g stroke="#28506A" stroke-width=".7" opacity=".25"><path d="M0 42H640M0 82H640M0 122H640M0 162H640M0 202H640"/><path d="M42 0V230M82 0V230M122 0V230M162 0V230M202 0V230M242 0V230M282 0V230M322 0V230M362 0V230M402 0V230"/></g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-22 162C48 36 117 31 172 101S272 209 335 126 415 34 466 81" stroke="#008DBF" stroke-width="15" opacity=".17" filter="url(#soft)"/>
+    <path d="M-22 162C48 36 117 31 172 101S272 209 335 126 415 34 466 81" stroke="url(#flow)" stroke-width="2.2" opacity=".84"/>
+    <path d="M-24 185C52 89 111 65 166 120S268 214 336 151 414 71 466 112" stroke="#31BCE8" stroke-width="1.2" opacity=".74"/>
+    <path d="M-12 128C56 10 126 8 190 86S285 183 348 115 422 20 466 60" stroke="#4CCFFF" stroke-width="1" opacity=".56"/>
+    <path d="M15 208C82 120 130 92 183 140S286 205 349 164 416 105 466 140" stroke="#1689BA" stroke-width="1.1" opacity=".7"/>
+  </g>
+  <g transform="translate(210 112) rotate(-8)">
+    <rect x="-111" y="-70" width="220" height="140" rx="13" fill="url(#board)" stroke="#23799D" stroke-width="1.6"/>
+    <rect x="-95" y="-55" width="188" height="110" rx="8" fill="none" stroke="#2B6783" stroke-width="1" opacity=".8"/>
+    <g stroke="#2EA7CE" stroke-width="1.2" fill="none" opacity=".9">
+      <path d="M-82-39H-51V-16H-28M-82 3H-60V25H-35M83-40H57V-18H34M83 5H61V27H37"/>
+      <path d="M-86 43H-57V31M88 42H57V31M-110-25H-96M-110 26H-96M109-24H95M109 27H95"/>
+      <path d="M-46-68V-56M-15-68V-56M16-68V-56M47-68V-56M-46 70V57M-15 70V57M16 70V57M47 70V57"/>
+    </g>
+    <rect x="-39" y="-33" width="78" height="66" rx="7" fill="#0B1D2B" stroke="url(#flow)" stroke-width="2.2"/>
+    <rect x="-29" y="-23" width="58" height="46" rx="4" fill="#123A54" stroke="#55D8FA" stroke-width="1"/>
+    <path d="M-20-14H20M-20-5H20M-20 4H20M-20 13H9" stroke="#8DEBFF" stroke-width="1.2" opacity=".72"/>
+    <g stroke="#8DEBFF" stroke-width="2"><path d="M-28-42V-34M-14-42V-34M0-42V-34M14-42V-34M28-42V-34M-28 34V42M-14 34V42M0 34V42M14 34V42M28 34V42"/><path d="M-48-25H-40M-48-12H-40M-48 1H-40M-48 14H-40M40-25H48M40-12H48M40 1H48M40 14H48"/></g>
+  </g>
+  <g transform="translate(42 65)" fill="none" stroke="#4CCFF2" stroke-width="1.6">
+    <rect x="0" y="0" width="32" height="105" rx="4" fill="#102A3A" stroke="#2EA7CE"/>
+    <path d="M8 12H24M8 27H24M8 42H24M8 57H24M8 72H24M8 87H24" stroke="#8DEBFF" opacity=".78"/>
+    <circle cx="16" cy="7" r="1.8" fill="#B7F5FF" stroke="none"/>
+  </g>
+  <g transform="translate(350 76)" fill="none" stroke="#42C5EA" stroke-width="1.6">
+    <rect x="0" y="0" width="80" height="42" rx="5" fill="url(#board)"/>
+    <path d="M10 9H70M10 19H70M10 29H70" stroke="#8DEBFF" opacity=".58"/>
+    <path d="M8 42V51M22 42V51M36 42V51M50 42V51M64 42V51" stroke="#7DE6FF"/>
+    <path d="M80 10H96V30H80" stroke="#2EA7CE" stroke-dasharray="3 3"/>
+  </g>
+  <g fill="#8DEBFF"><circle cx="21" cy="118" r="1.4"/><circle cx="94" cy="52" r="1.2"/><circle cx="120" cy="171" r="1.4"/><circle cx="160" cy="42" r="1.3"/><circle cx="289" cy="46" r="1.5"/><circle cx="323" cy="152" r="1.4"/><circle cx="389" cy="61" r="1.2"/><circle cx="435" cy="140" r="1.4"/></g>
+  <path d="M468 26V204" stroke="#2D607B" opacity=".6"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="490" y="83" fill="#F2F8FC" font-size="18" font-weight="700" letter-spacing=".6">INSIDE THE</text>
+    <text x="490" y="106" fill="#F2F8FC" font-size="18" font-weight="700" letter-spacing=".6">MACHINE</text>
+    <path d="M490 122H610" stroke="#00C6FF" stroke-width="2"/>
+    <text x="490" y="145" fill="#8DEBFF" font-size="8.9" letter-spacing="1">PC HARDWARE GUIDE</text>
+    <text x="490" y="163" fill="#A9BAC9" font-size="8.4" letter-spacing=".6">COMPONENTS · SYSTEMS</text>
+  </g>
+</svg>

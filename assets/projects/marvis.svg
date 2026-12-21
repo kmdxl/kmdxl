@@ -1,8 +1,51 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="MARVIS local-first personal AI assistant project artwork">
-<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0B1420"/><stop offset="1" stop-color="#12304A"/></linearGradient><linearGradient id="a" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#00C6FF"/><stop offset="1" stop-color="#8CEBFF"/></linearGradient></defs>
-<rect width="640" height="230" rx="18" fill="url(#bg)"/><g fill="none" stroke="#2C5872" opacity=".55"><path d="M0 176H640M0 194H640M420 0V230M440 0V230"/><circle cx="535" cy="105" r="85"/><circle cx="535" cy="105" r="64"/><circle cx="535" cy="105" r="42"/></g>
-<g transform="translate(485 52)" fill="none" stroke="url(#a)" stroke-width="3"><path d="M50 0 91 24V71L50 95 9 71V24Z"/><path d="M27 34 50 21 73 34V61L50 74 27 61Z"/><path d="M50 21V74M27 34 73 61M73 34 27 61"/><circle cx="50" cy="48" r="7" fill="#00C6FF" stroke="none"/></g>
-<g transform="translate(56 56)" fill="none" stroke="#00C6FF" stroke-width="2.5" opacity=".9"><rect x="0" y="14" width="92" height="66" rx="9"/><path d="M-8 88H100L88 99H4Z" fill="#0A1B29"/><path d="M17 35H75M17 48H63M17 61H54" stroke="#9DEBFF" stroke-linecap="round"/><circle cx="78" cy="61" r="4" fill="#C7F5FF" stroke="none"/></g>
-<text x="178" y="97" font-family="Arial,Helvetica,sans-serif" font-size="34" font-weight="700" letter-spacing="3" fill="#F4F8FC">MARVIS</text><text x="180" y="128" font-family="Arial,Helvetica,sans-serif" font-size="14" letter-spacing="2.2" fill="#00C6FF">LOCAL-FIRST PERSONAL AI</text><path d="M180 148H390" stroke="#C7A96B" stroke-width="2" opacity=".8"/><text x="180" y="174" font-family="Arial,Helvetica,sans-serif" font-size="13" fill="#B9C8D5">A personal assistant across devices</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="230" viewBox="0 0 640 230" role="img" aria-label="MARVIS personal assistant with connected devices and a glowing local AI core">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080F18"/><stop offset=".56" stop-color="#10243A"/><stop offset="1" stop-color="#07121D"/></linearGradient>
+    <linearGradient id="flow" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#087CA8"/><stop offset=".48" stop-color="#00C6FF"/><stop offset="1" stop-color="#B7F5FF"/></linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#153A54"/><stop offset="1" stop-color="#091724"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#00BCEB" stop-opacity=".34"/><stop offset="1" stop-color="#00BCEB" stop-opacity="0"/></radialGradient>
+    <filter id="soft" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+    <filter id="halo" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur stdDeviation="2.2"/></filter>
+  </defs>
+  <rect width="640" height="230" rx="16" fill="url(#bg)"/>
+  <ellipse cx="244" cy="112" rx="225" ry="135" fill="url(#glow)"/>
+  <g stroke="#28506A" stroke-width=".7" opacity=".25"><path d="M0 42H640M0 82H640M0 122H640M0 162H640M0 202H640"/><path d="M42 0V230M82 0V230M122 0V230M162 0V230M202 0V230M242 0V230M282 0V230M322 0V230M362 0V230M402 0V230"/></g>
+  <g fill="none" stroke-linecap="round">
+    <path d="M-20 157C48 35 119 28 170 99S270 212 333 128 414 35 464 81" stroke="#008DBF" stroke-width="14" opacity=".17" filter="url(#soft)"/>
+    <path d="M-20 157C48 35 119 28 170 99S270 212 333 128 414 35 464 81" stroke="url(#flow)" stroke-width="2" opacity=".82"/>
+    <path d="M-25 181C54 86 112 66 165 119S265 218 331 151 411 69 464 111" stroke="#31BCE8" stroke-width="1.25" opacity=".72"/>
+    <path d="M-12 126C57 11 126 7 190 86S282 182 347 115 420 20 464 61" stroke="#4CCFFF" stroke-width="1" opacity=".56"/>
+    <path d="M17 205C88 121 130 92 181 140S285 206 345 164 416 107 464 141" stroke="#1689BA" stroke-width="1" opacity=".7"/>
+    <path d="M34 55C104 93 131 156 205 159S316 93 366 68 420 59 464 91" stroke="#77E5FF" stroke-width=".9" opacity=".42"/>
+  </g>
+  <g transform="translate(39 75)" fill="none" stroke="#48CFF4" stroke-width="1.6" opacity=".9">
+    <rect x="0" y="5" width="104" height="66" rx="7" fill="url(#glass)" stroke="#2D9FC5"/>
+    <path d="M-7 76H111L100 85H4Z" fill="#0A1B29" stroke="#277A9B"/>
+    <path d="M13 23H82M13 34H68M13 45H56" stroke="#9DEBFF" stroke-linecap="round" opacity=".78"/>
+    <circle cx="87" cy="45" r="3" fill="#A8F2FF" stroke="none"/>
+    <path d="M18 56H43" stroke="#00C6FF" stroke-width="2"/>
+  </g>
+  <g transform="translate(357 77)" fill="none" stroke="#55D8FA" stroke-width="1.8">
+    <rect x="0" y="0" width="35" height="68" rx="7" fill="url(#glass)" stroke="#2D9FC5"/>
+    <path d="M11 8H24M14 59H21" stroke="#A8F2FF" stroke-linecap="round"/>
+    <path d="M7 20H28M7 29H28M7 38H24" stroke="#43BFE9" stroke-linecap="round" opacity=".78"/>
+  </g>
+  <g transform="translate(247 107)">
+    <circle r="47" fill="none" stroke="#087CA8" stroke-width="1" opacity=".5"/>
+    <circle r="36" fill="none" stroke="#32BDE8" stroke-width="1.2" opacity=".72"/>
+    <circle r="25" fill="#0B2234" stroke="url(#flow)" stroke-width="2"/>
+    <path d="M0-16 14-8 14 8 0 16-14 8-14-8Z" fill="#123A54" stroke="#7AE7FF" stroke-width="1.5"/>
+    <path d="M0-9V9M-8-4 8 4M8-4-8 4" stroke="#B9F7FF" stroke-width="1.1" opacity=".9"/>
+    <circle r="4" fill="#D0FAFF" filter="url(#halo)"/>
+    <circle r="2.2" fill="#D0FAFF"/>
+  </g>
+  <g fill="#8DEBFF"><circle cx="18" cy="117" r="1.5"/><circle cx="70" cy="62" r="1.2"/><circle cx="158" cy="89" r="1.5"/><circle cx="188" cy="145" r="1.3"/><circle cx="211" cy="169" r="1.6"/><circle cx="295" cy="174" r="1.2"/><circle cx="330" cy="126" r="1.6"/><circle cx="410" cy="55" r="1.3"/><circle cx="442" cy="78" r="1.4"/></g>
+  <path d="M468 26V204" stroke="#2D607B" opacity=".6"/>
+  <g font-family="Arial,Helvetica,sans-serif">
+    <text x="490" y="91" fill="#F2F8FC" font-size="22" font-weight="700" letter-spacing="1.5">MARVIS</text>
+    <path d="M490 109H610" stroke="#00C6FF" stroke-width="2"/>
+    <text x="490" y="132" fill="#8DEBFF" font-size="9.5" letter-spacing="1.4">LOCAL AI ASSISTANT</text>
+    <text x="490" y="153" fill="#A9BAC9" font-size="8.5" letter-spacing=".7">PRIVATE · CONNECTED</text>
+  </g>
 </svg>
