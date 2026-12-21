@@ -197,7 +197,12 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <tr>
 <td width="50%" valign="top">
 
-
+<h3><a href="https://github.com/kmdxl/organic-generative-art">✨ Organic Generative Art</a></h3>
+<p align="center"><a href="https://github.com/kmdxl/organic-generative-art"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/organic-generative-art.svg" width="100%" alt="Organic Generative Art flowing particle field" /></a></p>
+<p><strong>WebGPU Particle Art Engine</strong></p>
+<p>A browser-based 3D particle engine featuring procedural flow fields, GPU compute simulation, and a WebGL 2 fallback.</p>
+<p><img src="https://img.shields.io/badge/Stage-Phase%2002-12304A?style=flat-square&labelColor=0D1117" /></p>
+<p><sub>TypeScript · Three.js · WebGPU · WebGL 2 · Vite</sub></p>
 
 </td>
 <td width="50%" valign="top">
