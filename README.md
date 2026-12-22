@@ -71,9 +71,9 @@
   <sub>Application logic &amp; data</sub>
 </td>
 <td align="center" bgcolor="#101D2B">
-  <img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" alt="AI and local language models" /><br />
-  <strong>AI &amp; Local LLMs</strong><br />
-  <sub>Exploring local AI systems</sub>
+  <img src="https://skillicons.dev/icons?i=laravel" width="42" alt="Laravel" /><br />
+  <strong>Laravel</strong><br />
+  <sub>PHP web application framework</sub>
 </td>
 </tr>
 </table>
