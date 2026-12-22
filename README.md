@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <i>Turning curiosity into knowledge, and ideas into projects.</i>
+  <i>Building practical software across full-stack systems, backend engineering, and interactive web graphics.</i>
 </p>
 
 <p align="center">
@@ -29,7 +29,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2200&pause=650&color=00C6FF&center=true&vCenter=true&width=680&lines=Python+%E2%80%A2+C%2B%2B+%E2%80%A2+HTML+%E2%80%A2+CSS;SQL+%E2%80%A2+Git+%E2%80%A2+GitHub+%E2%80%A2+VS+Code" alt="Technology stack animation" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=16&duration=2200&pause=650&color=00C6FF&center=true&vCenter=true&width=680&lines=Python+%E2%80%A2+C%2B%2B+%E2%80%A2+JavaScript+%E2%80%A2+TypeScript+%E2%80%A2+PHP;Laravel+%E2%80%A2+PostgreSQL+%E2%80%A2+MySQL+%E2%80%A2+Docker" alt="Technology stack animation" />
 </p>
 
 <p align="center">
@@ -98,36 +98,76 @@
 <td width="100%" valign="top">
 
 ```yaml
-name: Mohammad Al-Hussein
 role: Aspiring Full-Stack Developer
 education: Computer Science Student
-goal: Become a Full-Stack Developer
 
-interests:
-  - Software Development
-  - Artificial Intelligence
+focus:
+  - End-to-End Web Applications
+  - Backend Systems & Data Architecture
   - Software Engineering
-  - System Architecture
+  - Interactive Web Graphics
 
-currently_learning:
-  - Python
-  - Frontend Development
-  - Backend Development
-  - Database Fundamentals
-  - Software Design
+engineering_interests:
+  - System Design
+  - Automated Testing
+  - Application Security
+  - Reliable Delivery
 
-mindset: Learn, Build, Improve.
+approach: Plan -> Build -> Verify -> Improve
 ```
 
-I'm a Computer Science student working toward becoming a Full-Stack Developer.
+I'm a Computer Science student focused on building complete, practical software.
 
-I'm building my skills across frontend and backend development, databases, and software design through practical projects. I enjoy exploring new technologies and understanding how complete software systems work.
+My work spans full-stack web applications, backend foundations, data-driven systems, and browser-based graphics. I enjoy taking projects from a clear problem definition through implementation, testing, and documented delivery.
 
-My goal is to grow into a well-rounded developer who can build useful applications from the user interface to the backend.
+I'm especially interested in sound architecture, secure development, and learning by building real projects.
 
 </td>
 </tr>
 </table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=CURRENT%20ENGINEERING%20FOCUS&fontSize=21&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<strong>Full-Stack Product Development</strong><br />
+Building complete web experiences with responsive interfaces, application logic, and persistent data.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Backend &amp; Data Engineering</strong><br />
+Designing dependable application foundations, database boundaries, and production-oriented services.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>Industrial &amp; Data-Driven Systems</strong><br />
+Exploring configurable production models, system validation, and operational scenario design.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Interactive Graphics &amp; GPU Computing</strong><br />
+Building browser-based visual experiences with modern rendering APIs and graceful fallback paths.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>Learning through implementation, testing, and continuous refinement.</i>
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
@@ -189,30 +229,126 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
-</p>
-
-<p align="center">
-  <i>Selected projects exploring practical software, automation, and intelligent systems.</i>
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=ENGINEERING%20PRINCIPLES&fontSize=21&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
 </p>
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-<h3>🧠 MARVIS</h3>
+<strong>Architecture Before Complexity</strong><br />
+Define boundaries, responsibilities, and decisions before expanding implementation.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Verification Over Assumptions</strong><br />
+Use tests, repeatable checks, and observable evidence to validate changes.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>Security &amp; Privacy by Design</strong><br />
+Treat secure defaults, data minimization, and clear permissions as design concerns.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Purposeful User Experience</strong><br />
+Favor accessible, responsive interfaces and motion that serves a clear purpose.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>Open-Source &amp; Practical Tooling</strong><br />
+Prefer transparent tools and reproducible workflows wherever practical.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>Documented Decisions</strong><br />
+Keep important scope, architecture, and delivery decisions traceable.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=DEVELOPMENT%20ROADMAP&fontSize=21&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<strong>01 / Full-Stack Delivery</strong><br />
+Grow from individual features toward complete, deployable applications with coherent frontend and backend experiences.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>02 / Backend Architecture</strong><br />
+Deepen API design, data integrity, service boundaries, and dependable database workflows.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+<strong>03 / Quality &amp; Operations</strong><br />
+Strengthen automated testing, CI workflows, dependency review, and deployment confidence.
+
+</td>
+<td width="50%" valign="top">
+
+<strong>04 / Graphics &amp; Computing</strong><br />
+Explore GPU-driven rendering, real-time simulation, and robust browser graphics.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <i>A direction for continued growth, not a self-assigned proficiency score.</i>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:12304A,100:00C6FF&height=3&section=header" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=48&section=header&text=FEATURED%20PROJECTS&fontSize=22&fontColor=00C6FF&fontAlign=50&fontAlignY=58" width="100%" />
+</p>
+
+<p align="center">
+  <i>A selection of software projects spanning local-first architecture, industrial systems, full-stack development, and interactive graphics.</i>
+</p>
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3><a href="https://github.com/kmdxl/marvis">🧠 MARVIS</a></h3>
 <p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/marvis-banner.jpg" width="100%" alt="MARVIS project artwork" /></p>
 <p><strong>Local-First Personal AI Assistant</strong></p>
-<p>A local-first personal assistant concept for Windows, with an Android companion for cross-device interaction.</p>
+<p>A privacy-conscious, local-first assistant architecture with Windows as the central coordinator and Android as a companion device.</p>
 <p><img src="https://img.shields.io/badge/Stage-Architecture%20%26%20Design-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
 <td width="50%" valign="top">
 
-<h3>🏭 Industrial Digital Twin Platform</h3>
+<h3><a href="https://github.com/kmdxl/industrial-digital-twin-platform">🏭 Industrial Digital Twin Platform</a></h3>
 <p align="center"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/industrial-digital-twin-banner.jpg" width="100%" alt="Industrial Digital Twin project artwork" /></p>
 <p><strong>Industrial Simulation System</strong></p>
-<p>A system focused on digital representations of production lines, operational simulation, and performance analysis.</p>
+<p>A configurable industrial platform focused on factory modeling, production-line foundations, system validation, and future scenario analysis.</p>
 <p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
 
 </td>
@@ -226,6 +362,7 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <p>A browser-based 3D particle engine featuring procedural flow fields, GPU compute simulation, and a WebGL 2 fallback.</p>
 <p><img src="https://img.shields.io/badge/Stage-Phase%2002-12304A?style=flat-square&labelColor=0D1117" /></p>
 <p><sub>TypeScript · Three.js · WebGPU · WebGL 2 · Vite</sub></p>
+<p><img src="https://img.shields.io/badge/Phase-02%20Complete-0A9D70?style=flat-square&labelColor=0D1117" alt="Phase 02 complete" /></p>
 
 </td>
 <td width="50%" valign="top">
@@ -233,9 +370,9 @@ My goal is to grow into a well-rounded developer who can build useful applicatio
 <h3><a href="https://github.com/kmdxl/inside-the-machine">⚙️ Inside the Machine</a></h3>
 <p align="center"><a href="https://github.com/kmdxl/inside-the-machine"><img src="https://raw.githubusercontent.com/kmdxl/kmdxl/main/assets/projects/inside-the-machine-banner.jpg" width="100%" alt="Inside the Machine PC hardware encyclopedia artwork" /></a></p>
 <p><strong>PC Hardware Encyclopedia</strong></p>
-<p>A Laravel 12-powered guide to essential PC components, with an image-led catalog and dedicated detail pages backed by MySQL and Eloquent.</p>
+<p>A bilingual Laravel 12 reference experience for PC components, featuring an image-led catalog, localized detail pages, and Arabic right-to-left support.</p>
 <p><img src="https://img.shields.io/badge/Stage-In%20Development-12304A?style=flat-square&labelColor=0D1117" /></p>
-<p><sub>PHP · Laravel 12 · MySQL · Blade</sub></p>
+<p><sub>PHP · Laravel 12 · MySQL · Blade · Vite</sub></p>
 
 </td>
 </tr>
